@@ -5,7 +5,7 @@
 1. In the Source field type `\\st-dfs.sedonatek.com\Networking\NuGet`
 1. Click OK.
 
-![](https://github.com/QC-DevOps/CSharp/blob/master/Wiki/Images/LocalNuget/LocalNuget-1.png)
+![](https://github.com/QC-DevOps/Documents/blob/master/Wiki/Images/LocalNuget/LocalNuget-1.png)
 
 	
 ## How to use the new feed
@@ -17,9 +17,9 @@
 1. Check the boxes for the projects you would like to install to.
 1. Click Install.
 
-![](https://github.com/QC-DevOps/CSharp/blob/master/Wiki/Images/LocalNuget/LocalNuget-2.png)
+![](https://github.com/QC-DevOps/Documents/blob/master/Wiki/Images/LocalNuget/LocalNuget-2.png)
 
-![](https://github.com/QC-DevOps/CSharp/blob/master/Wiki/Images/LocalNuget/LocalNuget-3.png)
+![](https://github.com/QC-DevOps/Documents/blob/master/Wiki/Images/LocalNuget/LocalNuget-3.png)
 
 
 ## Download/Install NuGet.exe
@@ -42,7 +42,7 @@
 1. Type the following command `nuget pack TheNameOfClassLibraryProject.csproj`
 1. Now publish the nuget package to the network path via the following command `nuget push TheNameOfClassLibraryProject.1.0.0.0.nupkg -source "\\st-dfs.sedonatek.com\Networking\NuGet"`
 	
-![](https://github.com/QC-DevOps/CSharp/blob/master/Wiki/Images/LocalNuget/LocalNuget-4.png)
+![](https://github.com/QC-DevOps/Documents/blob/master/Wiki/Images/LocalNuget/LocalNuget-4.png)
 
 
 ## Create/Publish NuGet Package Automatically
@@ -77,4 +77,4 @@
 ```
 14. Save and reload the project.
 
-![](https://github.com/QC-DevOps/CSharp/blob/master/Wiki/Images/LocalNuget/LocalNuget-5.png)
+![](https://github.com/QC-DevOps/Documents/blob/master/Wiki/Images/LocalNuget/LocalNuget-5.png)
